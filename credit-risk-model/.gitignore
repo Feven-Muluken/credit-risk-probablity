@@ -1,0 +1,7 @@
+data/*
+data/raw/data.csv
+models/
+__pycache__/
+.ipynb_checkpoints/
+.env
+mlruns/
